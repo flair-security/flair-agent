@@ -11,7 +11,7 @@
 **Stack**: Go 1.24+, C, eBPF (libbpf), Linux kernel ≥ 5.15  
 **Role**: Network capture agent — produces `Flow` structs, sends to flair-core ingest API  
 **CAP required**: `CAP_NET_ADMIN`, `CAP_BPF` (or `CAP_SYS_ADMIN` on older kernels)  
-**Licence**: BSL-1.1
+**Licence**: GPL v3 (+ internal-use exception — see LICENSE)
 
 ---
 
